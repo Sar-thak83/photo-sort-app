@@ -19,6 +19,7 @@ backend/uploads/
 
 # next.js
 /.next/
+/frontend/.next-dev/
 /out/
 
 # production

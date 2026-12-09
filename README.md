@@ -1,4 +1,4 @@
-# Photo Sort App
+# Among
 
 A web application that helps users find their photos in large event photo collections using facial recognition technology.
 
